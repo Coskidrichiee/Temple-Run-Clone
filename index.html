@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temple Run Style Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="instructionsScreen">
+      <h1>Temple Run Style Game</h1>
+      <div id="instructions">
+        <h3>How to Play:</h3>
+        <ul>
+          <li>🟧 Use <strong>Left (←)</strong> and <strong>Right (→)</strong> arrow keys to move.</li>
+          <li>⬆️ Press <strong>Up (↑)</strong> to jump.</li>
+          <li>🚧 Avoid red obstacles as they fall from the top.</li>
+          <li>🏆 Gain points for each obstacle you dodge.</li>
+          <li>🔊 Click the sound icon to toggle background music.</li>
+        </ul>
+      </div>
+      <button id="startBtn">Start Game</button>
+    </div>
+
+    <div id="gameUI" style="display: none;">
+      <div id="score">Score: 0</div>
+      <button onclick="toggleMusic()" id="musicBtn">🔊 Toggle Music</button>
+      <audio id="bgMusic" src="BackgroundMusic.mp3" loop autoplay></audio>
+      <canvas id="gameCanvas"></canvas>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
